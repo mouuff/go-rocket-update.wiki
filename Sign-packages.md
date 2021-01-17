@@ -22,8 +22,22 @@ $ rocket-update keygen
 **It is very important that you keep your private key (id_rsa) in a secure place!**
 
 ## 2. Sign your package
+Example with your package folder being `binaries_windows`
+```
+$ rocket-update sign -key id_rsa -path binaries_windows
+2021/01/17 12:05:01 Reading private key...
+2021/01/17 12:05:01 Computing signatures...
+2021/01/17 12:05:01 Writing binaries_windows\signatures.json ...
+2021/01/17 12:05:01 Signed successfully! Don't forget to keep your private key in a safe place!
+```
 
-## 3. Verify that your package is signed (not required)
+## 3. Verify that your package is signed (optionnal)
+```
+$ rocket-update verify -pubkey id_rsa.pub -path binaries_windows
+2021/01/17 12:07:02 Reading public key...
+2021/01/17 12:07:02 Reading binaries_windows\signatures.json ...
+All files verified!
+```
 
 ## 4. Setting up the secure provider
 
