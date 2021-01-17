@@ -11,4 +11,21 @@ For example, if you are using the `provider.Github` then the connection is alrea
 
 # Example
 
+## 1. Generating your public and private key
+
+```
+$ rocket-update keygen
+2021/01/17 10:39:02 Generating keys...
+2021/01/17 10:39:04 Created private key: id_rsa
+2021/01/17 10:39:04 Created public key: id_rsa.pub
+```
+**It is very important that you keep your private key (id_rsa) in a secure place!**
+
+## 2. Sign your package
+
+## 3. Verify that your package is signed (not required)
+
+## 4. Setting up the secure provider
+
+
 
