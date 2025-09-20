@@ -41,7 +41,7 @@ $ rocket-update sign -key id_rsa -path binaries_windows
 
 ## 3. Verify that your package is signed (optionnal)
 ```
-$ rocket-update verify -pubkey id_rsa.pub -path binaries_windows
+$ rocket-update verify -publicKey id_rsa.pub -path binaries_windows
 2021/01/17 12:07:02 Reading public key...
 2021/01/17 12:07:02 Reading binaries_windows\signatures.json ...
 All files verified!
