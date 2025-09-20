@@ -7,6 +7,10 @@ With this method your updates must be signed with your private key.
 ALWAYS KEEP YOUR PRIVATE KEY IN A SAFE PLACE AND DO NOT SHARE IT
 
 # Getting started
+
+Install `rocket-update` command:
+`go install github.com/mouuff/go-rocket-update/cmd/rocket-update@latest`
+
 After installing this project you should have the `rocket-update` command which provides the following features:
 * Generate private and public keys
 * Sign packages
